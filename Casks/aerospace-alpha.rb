@@ -1,6 +1,6 @@
 cask "aerospace-alpha" do
-  version "2.4"
-  sha256 "c38ecb60917fdc54b180829eaf3fc5832456fd0c94f2d6217f13936469de6b68"
+  version "2.5"
+  sha256 "56da41bd8b984ade98afb907d06f9d284ec3a2ecab1f6b10341c107bffe49a85"
 
   url "https://github.com/JasonBates/AeroSpace-Alpha/releases/download/v#{version}/AeroSpace-Alpha-v#{version}.zip"
   name "AeroSpace Alpha"
