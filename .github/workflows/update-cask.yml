@@ -40,7 +40,7 @@ jobs:
   verify:
     needs: check
     if: ${{ needs.check.outputs.version != '' }}
-    runs-on: xcode-27
+    runs-on: macos-15 # starts reliably; no Xcode version is needed
     permissions:
       contents: read
     outputs:
