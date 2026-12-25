@@ -20,7 +20,7 @@ Update with `brew upgrade --cask aerospace-alpha`. This quits AeroSpace, so open
 
 - The cask fixes the SHA-256 checksum of each release. Homebrew refuses a file that differs.
 - Alpha is signed with an Apple Developer ID and notarized by Apple. The cask leaves macOS's quarantine check in place, so Gatekeeper checks the app when you first open it.
-- A daily job moves the cask to a newer release only after confirming the signature belongs to the usual developer and Apple has notarized both the app and the command-line tool. It never moves to an older version.
+- Before the cask moves to a new release, a script downloads the published file and checks that the signature belongs to the usual developer and that Apple has notarized both the app and the command-line tool. It never moves to an older version.
 
 To check the installed app yourself:
 
